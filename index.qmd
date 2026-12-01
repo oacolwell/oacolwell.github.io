@@ -1,11 +1,20 @@
 ---
-title: "oacolwell.github.io"
+title: "Olivia Colwell"
+about:
+  template: jolla
+  image: images/headshot1.jpeg
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/oacolwell
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/olivia-colwell/
 ---
 
-This is a Quarto website.
+## *Graduate Research Assistant*
+Department of Bioinformatics, University of British Columbia | September 2026 - Present
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+### Education
+- B.S. Bioengineering, University of Washington | June 2025
+- M.Sc Bioinformatics, University of British Columbia | September 2026 - Present

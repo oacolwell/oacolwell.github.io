@@ -7,7 +7,8 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: Home
+        text: Home # overwrite the title on nav bar
+      - courses.qmd # use same title on nav bar
 
 format:
   html:

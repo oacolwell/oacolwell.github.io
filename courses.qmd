@@ -1,0 +1,12 @@
+---
+title: "Courses"
+format: html
+---
+
+## Coursework
+
+- [STAT 545A](https://ubc-stat.github.io/stat545/)
+- [STAT 545B](https://ubc-stat.github.io/stat545/)
+- BIOF 501A
+- BMEG 591N
+
