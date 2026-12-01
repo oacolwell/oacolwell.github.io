@@ -5,15 +5,30 @@ project:
 website:
   title: "Olivia Colwell"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home # overwrite the title on nav bar
+        text: " " # overwrite the title on nav bar
+        icon: house-door-fill
       - courses.qmd # use same title on nav bar
+      - sidebar:projects
+    
+  sidebar:
+  - id: projects
+    title: "Projects"
+    style: "docked"
+    background: light
+    collapse-level: 2
+    contents: 
+      - projects/project1.qmd
+      - projects/project2.qmd
+      
 
 format:
   html:
     theme:
-      - cosmo
+      - minty
       - brand
     css: styles.css
     toc: true

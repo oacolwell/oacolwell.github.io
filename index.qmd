@@ -2,7 +2,7 @@
 title: "Olivia Colwell"
 about:
   template: jolla
-  image: images/headshot1.jpeg
+  image: images/headshot1.jpg
   links:
     - icon: github
       text: GitHub
@@ -13,8 +13,12 @@ about:
 ---
 
 ## *Graduate Research Assistant*
-Department of Bioinformatics, University of British Columbia | September 2026 - Present
+Department of Biochemistry and Molecular Biology & Edwin S.H. Leong Centre for Healthy Aging, University of British Columbia | September 2026 - Present
 
 ### Education
-- B.S. Bioengineering, University of Washington | June 2025
-- M.Sc Bioinformatics, University of British Columbia | September 2026 - Present
+
+#### Master of Science, Bioinformatics
+The University of British Columbia (Vancouver, BC) | September 2026 - Present
+
+#### Bachelor of Science, Bioengineering 
+University of Washington (Seattle, WA) | June 2025
