@@ -1,0 +1,12 @@
+---
+title: "Completed Coursework"
+format: html
+sidebar: false
+toc: false
+---
+
+### University of British Columbia
+
+- BIOF 501A: Special Topics in Bioinformatics
+- BMEG 591N: Biomedical Data Fundamentals
+- STAT 545A/B: Exploratory Data Analysis

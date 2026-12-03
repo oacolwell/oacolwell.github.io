@@ -1,0 +1,46 @@
+---
+title: "Completed Coursework"
+format: html
+sidebar: false
+toc: false
+---
+
+### University of Washington
+##### Mathematics
+- MATH 124/125/16: Calculus with Analytic Geometry
+- MATH 207: Differential Equations
+- MATH 208: Linear Algebra
+- STAT 311: Statistical Methods
+
+##### Sciences
+- BIOL 180/200/220: Biology
+- CHEM 142/152/162: General Chemistry
+- CHEM 237: Organic Chemistry
+- PHYS 121: Mechanics
+- PHYS 122: Electromagnetism
+
+##### Bioengineering Core
+- BIOEN 315: Biochemical Molecular Engineering
+- BIOEN 316: Biomedical Signals & Sensors
+- BIOEN 325/335: Biotransport I/II
+- BIOEN 326: Solid & Gel Mechanics
+- BIOEN 336: Bioengineering Systems & Control
+- BIOEN 345: Failure Analysis & Human Physiology
+- BIOEN 400: Bioengineering Design
+- BIOEN 402: Capstone Research & Design
+
+##### Electives
+- ANTH 215: Medical Anthropology & Global Health
+- BIOEN 415: Bioconjugates
+- BIOEN 437: Computational Systems Biology
+- BIOEN 463: Optogenetics
+- BIOEN 470: Systems Immunology & Immunoengineering
+- BIOEN 481: Engineering Cell Biology
+- BIOEN 487: Bioengineering & Nanotechnology
+- GENOME 373: Genomic Informatics
+- INFO 201: Data Science Foundations
+- PHG 301: Genetic Epidemiology
+- PHG 303: Direct-to-Consumer Genetic Testing
+
+
+

@@ -1,23 +1,71 @@
 [
   {
+    "objectID": "education.html",
+    "href": "education.html",
+    "title": "Education",
+    "section": "",
+    "text": "M.Sc. in Bioinformatics\n\nUniversity of British Columbia | Vancouver, BC, Canada\nPI: Emilia Lim, Ph.D.\nGraduate Research Assistant at the Lim Lab\nAwards & Recognitions:\n\nNSERC CREATE “Multi-Scale Multi-Modal Image and Omics Computing for Health” Graduate Student Award\nInternational Student Award\n\n\n\n\n\n\n\nB.S. in Bioengineering\nwith a minor in Data Science\n\nUniversity of Washington | Seattle, WA, USA\nPI: Elizabeth Nance, Ph.D.\nUndergraduate Research Assistant at the Nance Lab\nAwards & Recognitions:\n\nMary Gates Research Scholarship\nCum Laude (top 10% in the College of Engineering)\nAnnual Dean’s List (all years)\n\nActivities & Societies\n\nBioExplore\nBiomedical Engineering Society\nSociety of Women Engineers\nTau Beta Pi Engineering Honor Society\n\n\n\n\n\n\n\nHigh School Diploma\n\nRoosevelt High School | Seattle, WA, USA"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Olivia Colwell",
     "section": "",
-    "text": "Department of Biochemistry and Molecular Biology & Edwin S.H. Leong Centre for Healthy Aging, University of British Columbia | September 2026 - Present\n\n\n\n\nThe University of British Columbia (Vancouver, BC) | September 2026 - Present\n\n\n\nUniversity of Washington (Seattle, WA) | June 2025"
+    "text": "Graduate Research Assistant\nDepartment of Biochemistry and Molecular Biology & Edwin S.H. Leong Centre for Healthy Aging, University of British Columbia | September 2026 - Present\n\nEducation\n\nMaster of Science, Bioinformatics\nUniversity of British Columbia (Vancouver, BC) | September 2026 - Present\n\n\nBachelor of Science, Bioengineering\nUniversity of Washington (Seattle, WA) | June 2025"
   },
   {
-    "objectID": "index.html#graduate-research-assistant",
-    "href": "index.html#graduate-research-assistant",
-    "title": "Olivia Colwell",
+    "objectID": "coursework/uw.html",
+    "href": "coursework/uw.html",
+    "title": "Completed Coursework",
     "section": "",
-    "text": "Department of Biochemistry and Molecular Biology & Edwin S.H. Leong Centre for Healthy Aging, University of British Columbia | September 2026 - Present\n\n\n\n\nThe University of British Columbia (Vancouver, BC) | September 2026 - Present\n\n\n\nUniversity of Washington (Seattle, WA) | June 2025"
+    "text": "University of Washington\n\nMathematics\n\nMATH 124/125/16: Calculus with Analytic Geometry\nMATH 207: Differential Equations\nMATH 208: Linear Algebra\nSTAT 311: Statistical Methods\n\n\n\nSciences\n\nBIOL 180/200/220: Biology\nCHEM 142/152/162: General Chemistry\nCHEM 237: Organic Chemistry\nPHYS 121: Mechanics\nPHYS 122: Electromagnetism\n\n\n\nBioengineering Core\n\nBIOEN 315: Biochemical Molecular Engineering\nBIOEN 316: Biomedical Signals & Sensors\nBIOEN 325/335: Biotransport I/II\nBIOEN 326: Solid & Gel Mechanics\nBIOEN 336: Bioengineering Systems & Control\nBIOEN 345: Failure Analysis & Human Physiology\nBIOEN 400: Bioengineering Design\nBIOEN 402: Capstone Research & Design\n\n\n\nElectives\n\nANTH 215: Medical Anthropology & Global Health\nBIOEN 415: Bioconjugates\nBIOEN 437: Computational Systems Biology\nBIOEN 463: Optogenetics\nBIOEN 470: Systems Immunology & Immunoengineering\nBIOEN 481: Engineering Cell Biology\nBIOEN 487: Bioengineering & Nanotechnology\nGENOME 373: Genomic Informatics\nINFO 201: Data Science Foundations\nPHG 301: Genetic Epidemiology\nPHG 303: Direct-to-Consumer Genetic Testing",
+    "crumbs": [
+      "University of Washington"
+    ]
   },
   {
-    "objectID": "courses.html",
-    "href": "courses.html",
-    "title": "Coursework",
+    "objectID": "projects/capstone/capstone.html",
+    "href": "projects/capstone/capstone.html",
+    "title": "Undergraduate Capstone Project",
     "section": "",
-    "text": "University of British Columbia\n\nSTAT 545A/B: Exploratory Data Analysis\nBIOF 501A: Special Topics in Bioinformatics\nBMEG 591N: Biomedical Data Fundamentals\n\n\n\nUniversity of Washington\n\nBIOEN 315: Biochemical Molecular Engineering\nBIOEN 316: Biomedical Signals & Sensors\nBIOEN 336: Bioengineering Systems & Control\nBIOEN 437: Computational Systems Biology\nBIOEN 470: Systems Immunology & Immunoengineering\nBIOEN 481: Engineering Cell Biology\nGENOME 373: Genomic Informatics\nPHG 301: Genetic Epidemiology"
+    "text": "UW Bioengineering Research & Design Capstone\n\nTitle: Astrocyte-Derived Extracellular Vesicles for Therapeutic Intervention in an Organotypic Model of Neonatal Hypoxic-Ischemic Brain Injury\nAdvisor: Dr. Elizabeth Nance"
+  },
+  {
+    "objectID": "projects/whaletracker/whaletracker.html",
+    "href": "projects/whaletracker/whaletracker.html",
+    "title": "STAT 545B: WhaleTracker",
+    "section": "",
+    "text": "A dashboard for STAT 545B @ UBC\n\nThis R Shiny app tracks recorded observations of whale species (orcas, belugas, narwhals, humpback whales, and gray whales) around Canada and surrounding regions from 1971 to 2026.\nThe app allows users to specify the range of years, select whale species, and select locations. The features update according to the user’s specifications.\nThe data used to make this app was downloaded from OBIS (Ocean Biodiversity Information System).\nShiny app: https://oacolwell.shinyapps.io/whaletracker/"
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A selection of personal and academic projects.\n\n\n\n\n\n\nNote\n\n\n\nMore to be added as they come\n\n\n\n\n\n\n\n\n\n\n\n\nSTAT 545B: WhaleTracker\n\n\n\n\n\n\n\n\n\n\n\n\nBIOF 501A: Nextflow Pipeline\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate Capstone Project\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n\n\n\n\nProject\nType\nYear\nAffiliation\n\n\n\n\nSTAT 545B: WhaleTracker\nAcademic\n2026\nUniversity of British Columbia\n\n\nBIOF 501A: Nextflow Pipeline\nAcademic\n2026\nUniversity of British Columbia\n\n\nUndergraduate Capstone Project\nAcademic\n2025\nUniversity of Washington"
+  },
+  {
+    "objectID": "projects/biof501/biof501.html",
+    "href": "projects/biof501/biof501.html",
+    "title": "BIOF 501A: Nextflow Pipeline",
+    "section": "",
+    "text": "UBC BIOF 501A Project: A Nextflow Pipeline for Ordered-Dose Bulk RNA-Seq\n\nCase study: Dose-dependent transcriptional response to PM2.5 in airway epithelium\nGitHub: https://github.com/oacolwell/BIOF501A_Pipeline"
+  },
+  {
+    "objectID": "coursework/ubc.html",
+    "href": "coursework/ubc.html",
+    "title": "Completed Coursework",
+    "section": "",
+    "text": "University of British Columbia\n\nBIOF 501A: Special Topics in Bioinformatics\nBMEG 591N: Biomedical Data Fundamentals\nSTAT 545A/B: Exploratory Data Analysis",
+    "crumbs": [
+      "University of British Columbia"
+    ]
+  },
+  {
+    "objectID": "experience.html",
+    "href": "experience.html",
+    "title": "Experience",
+    "section": "",
+    "text": "Graduate Research Assistant\n\n\n\nUniversity of British Columbia, Lim Lab\nPI: Dr. Emilia Lim\nVancouver, BC, Canada\nSep 2026 - present\n\n\n\n\n\n\nCell Line Development Intern\n\n\n\nGenentech\nSouth San Francisco, CA, USA\nJun 2025 - May 2026\n\n\n\n\n\n\nUndergraduate Teaching Assistant\n\n\n\nUniversity of Washington, BIOEN 400\nInstructor: Dr. Patrick Boyle\nSeattle, WA, USA\nMar 2025 - Jun 2025\n\n\n\n\n\n\nUndergraduate Research Assistant\n\n\n\nUniversity of Washington, Nance Lab \nPI: Dr. Elizabeth Nance\nSeattle, WA, USA\nApr 2023 - Jun 2025\n\n\n\n\n\n\nProtein Therapeutics Intern\n\n\n\nAlpine Immune Sciences / Vertex Pharmaceuticals \nSeattle, WA, USA\nJun 2024 - Sep 2024"
   }
 ]

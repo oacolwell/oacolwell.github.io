@@ -1,0 +1,92 @@
+---
+title: "Experience"
+format: html
+page-layout: full
+---
+
+::::: {.grid .text-center}
+
+:::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100}
+::: {.card-header}
+#### Graduate Research Assistant
+:::
+::: {.card-body}
+![](images/ubc2.png){.card-img-top style="height: 100px; object-fit: contain;"}
+
+**University of British Columbia, [Lim Lab](https://emilialimlab.github.io/)**\
+PI: Dr. Emilia Lim
+
+*Vancouver, BC, Canada*\
+Sep 2026 - present
+:::
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100}
+::: {.card-header}
+#### Cell Line Development Intern
+:::
+::: {.card-body}
+![](images/genentech.png){.card-img-top style="height: 100px; object-fit: contain;"}
+
+**Genentech**
+
+*South San Francisco, CA, USA*\
+Jun 2025 - May 2026
+:::
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100}
+::: {.card-header}
+#### Undergraduate Teaching Assistant
+:::
+::: {.card-body}
+![](images/uwbioe.png){.card-img-top style="height: 100px; object-fit: contain;"}
+
+**University of Washington, BIOEN 400**\
+Instructor: Dr. Patrick Boyle
+
+*Seattle, WA, USA*\
+Mar 2025 - Jun 2025
+:::
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4 .g-start-md-3}
+::: {.card .h-100}
+::: {.card-header}
+#### Undergraduate Research Assistant
+:::
+::: {.card-body}
+![](images/uwcheme.png){.card-img-top style="height: 100px; object-fit: contain;"}
+
+**University of Washington, [Nance Lab](https://www.nancelab.com/) **\
+PI: Dr. Elizabeth Nance
+
+*Seattle, WA, USA*\
+Apr 2023 - Jun 2025
+:::
+:::
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+::: {.card .h-100}
+::: {.card-header}
+#### Protein Therapeutics Intern
+:::
+::: {.card-body}
+![](images/alpinevertex.png){.card-img-top style="height: 100px; object-fit: contain;"}
+
+**Alpine Immune Sciences / Vertex Pharmaceuticals **
+
+*Seattle, WA, USA*\
+Jun 2024 - Sep 2024
+:::
+:::
+::::
+
+:::::

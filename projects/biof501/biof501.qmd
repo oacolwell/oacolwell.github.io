@@ -1,0 +1,12 @@
+---
+title: "BIOF 501A: Nextflow Pipeline"
+image: "biof501.png"
+---
+
+UBC BIOF 501A Project: A Nextflow Pipeline for Ordered-Dose Bulk RNA-Seq
+
+![](biof501.png)
+
+Case study: Dose-dependent transcriptional response to PM2.5 in airway epithelium
+
+GitHub: <https://github.com/oacolwell/BIOF501A_Pipeline>

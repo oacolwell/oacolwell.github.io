@@ -1,0 +1,16 @@
+---
+title: "STAT 545B: WhaleTracker"
+image: "whaletracker.png"
+---
+
+A dashboard for STAT 545B @ UBC
+
+![](whaletracker.png)
+
+This R Shiny app tracks recorded observations of whale species (orcas, belugas, narwhals, humpback whales, and gray whales) around Canada and surrounding regions from 1971 to 2026.
+
+The app allows users to specify the range of years, select whale species, and select locations. The features update according to the user's specifications.
+
+The data used to make this app was downloaded from [OBIS (Ocean Biodiversity Information System)](https://obis.org/data/access/).
+
+Shiny app: <https://oacolwell.shinyapps.io/whaletracker/>

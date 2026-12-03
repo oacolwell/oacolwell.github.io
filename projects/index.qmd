@@ -1,0 +1,30 @@
+---
+title: "Projects"
+listing:
+  - id: project-grid
+    fields: [image, title]
+    contents:
+      - whaletracker
+      - biof501
+      - capstone
+    type: grid
+    grid-item-border: true
+    sort: false
+---
+A selection of personal and academic projects.
+
+::: {.callout-note}
+More to be added as they come
+:::
+
+::: {#project-grid}
+:::
+
+| Project | Type | Year | Affiliation |
+|---------|------|------|-------------|
+| STAT 545B: WhaleTracker | Academic | 2026 | University of British Columbia |
+| BIOF 501A: Nextflow Pipeline | Academic | 2026 | University of British Columbia |
+| Undergraduate Capstone Project | Academic | 2025 | University of Washington |
+
+
+

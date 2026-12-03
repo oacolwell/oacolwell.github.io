@@ -1,0 +1,54 @@
+---
+title: "Education"
+format: html
+---
+
+::: {.timeline .vertical}
+::: {.event data-label="Present"}
+![](images/ubc.png){width="100px"}
+
+### M.Sc. in Bioinformatics
+
+#### University of British Columbia | *Vancouver, BC, Canada*
+
+PI: Emilia Lim, Ph.D.\
+Graduate Research Assistant at the [Lim Lab](https://emilialimlab.github.io/)
+
+Awards & Recognitions:
+
+- NSERC CREATE "Multi-Scale Multi-Modal Image and Omics Computing for Health" Graduate Student Award
+- International Student Award
+:::
+::: {.event data-label="2025"}
+![](images/uw.png){width="100px"}
+
+### B.S. in Bioengineering
+*with a minor in Data Science*
+
+#### University of Washington | *Seattle, WA, USA*
+
+PI: Elizabeth Nance, Ph.D.\
+Undergraduate Research Assistant at the [Nance Lab](https://www.nancelab.com/)
+
+Awards & Recognitions:
+
+- Mary Gates Research Scholarship
+- Cum Laude (top 10% in the College of Engineering)
+- Annual Dean's List (all years)
+
+Activities & Societies
+
+- BioExplore
+- Biomedical Engineering Society
+- Society of Women Engineers
+- Tau Beta Pi Engineering Honor Society
+
+:::
+::: {.event data-label="2021"}
+![](images/rhs.png){width="100px"}
+
+### High School Diploma
+
+#### Roosevelt High School | *Seattle, WA, USA*
+:::
+:::

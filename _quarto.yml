@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Olivia Colwell"
+  favicon: images/favicon.png
   navbar:
     background: primary
     search: true
@@ -11,18 +12,22 @@ website:
       - href: index.qmd
         text: " " # overwrite the title on nav bar
         icon: house-door-fill
-      - courses.qmd # use same title on nav bar
-      - sidebar:projects
+      - education.qmd # use same title on nav bar
+      - sidebar:coursework
+      - experience.qmd
+      - projects/index.qmd
     
   sidebar:
-  - id: projects
-    title: "Projects"
+  - id: coursework
+    title: "Coursework"
     style: "docked"
     background: light
     collapse-level: 2
     contents: 
-      - projects/project1.qmd
-      - projects/project2.qmd
+      - text: "University of British Columbia"
+        href: coursework/ubc.qmd
+      - text: "University of Washington"
+        href: coursework/uw.qmd
       
 
 format:
@@ -31,7 +36,10 @@ format:
       - minty
       - brand
     css: styles.css
-    toc: true
+    toc: false
+
+filters:
+  - timeline
 
 
 

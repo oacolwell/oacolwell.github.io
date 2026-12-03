@@ -12,13 +12,14 @@ about:
       href: https://www.linkedin.com/in/olivia-colwell/
 ---
 
-## *Graduate Research Assistant*
+*Graduate Research Assistant*
+
 Department of Biochemistry and Molecular Biology & Edwin S.H. Leong Centre for Healthy Aging, University of British Columbia | September 2026 - Present
 
 ### Education
 
 #### Master of Science, Bioinformatics
-The University of British Columbia (Vancouver, BC) | September 2026 - Present
+University of British Columbia (Vancouver, BC) | September 2026 - Present
 
 #### Bachelor of Science, Bioengineering 
 University of Washington (Seattle, WA) | June 2025

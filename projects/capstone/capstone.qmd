@@ -1,0 +1,12 @@
+---
+title: "Undergraduate Capstone Project"
+image: "capstone.png"
+---
+
+UW Bioengineering Research & Design Capstone
+
+![](capstone.png)
+
+Title: Astrocyte-Derived Extracellular Vesicles for Therapeutic Intervention in an Organotypic Model of Neonatal Hypoxic-Ischemic Brain Injury
+
+Advisor: Dr. Elizabeth Nance
