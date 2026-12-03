@@ -16,6 +16,12 @@ website:
       - sidebar:coursework
       - experience.qmd
       - projects/index.qmd
+    right:
+      - href: "https://github.com/oacolwell"
+        icon: github
+      - href: "https://www.linkedin.com/in/olivia-colwell/"
+        icon: linkedin
+      
     
   sidebar:
   - id: coursework
